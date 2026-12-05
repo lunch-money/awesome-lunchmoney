@@ -585,7 +585,7 @@
           label: "Website"
 
     - name: WalletFeed
-      description: An iPhone app that reads Apple Card, Apple Cash and Savings transactions from Apple Wallet through FinanceKit and sends new and changed ones to a Lunch Money manual account with the v2 API. It needs no account, and the API token stays in the iPhone Keychain. US only, iOS 26 or later. Lunch Money sync is part of WalletFeed Pro, a paid subscription or one-time Lifetime purchase.
+      description: Another way to get Apple Card, Apple Cash and Savings transactions from Apple Wallet into Lunch Money. LunchSync (above) is free and made for Lunch Money, and is the first one to try. WalletFeed is a general Apple Card export app with Lunch Money as one of its destinations, so it mostly suits people who already use it to send the same transactions to Google Sheets, a CSV file or another budget and want one app for all of them. US only, iOS 26 or later. Lunch Money sync is part of WalletFeed Pro, a paid subscription or one-time Lifetime purchase.
       author: Phillip Harrison
       lang: ios
       url: https://apps.apple.com/us/app/walletfeed/id6827429675
