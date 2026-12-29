@@ -589,3 +589,10 @@
       links:
         - url: https://receiptrabbit.io
           label: "Website"
+
+    - name: CAMT and MT940 to CSV
+      description: Converts CAMT.053 and MT940 bank statement files into CSV in the browser, for banks that offer no CSV export. One file at a time is free.
+      author: Pitufo Holdings GmbH
+      lang: web
+      url: https://bankdatei.pitufo-holdings.de/en/camt-mt940-to-excel/
+      url_label: "Website"
